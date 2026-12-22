@@ -21,4 +21,6 @@
 - inf ability
 - dumb enemy
 - inf ult
+- god
+- dmg multi
 
